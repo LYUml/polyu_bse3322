@@ -2,7 +2,7 @@
   "date": "2026-11-13",
   "files": [
     {
-      "source": "C:\\Users\\lyuml-win\\iCloudDrive\\Desktop\\y3_s1\\bse3322\\04_project\\Presentation_Schedule_R2.xlsx",
+      "source": "C:\\Users\\username\\iCloudDrive\\Desktop\\y3_s1\\bse3322\\04_project\\Presentation_Schedule_R2.xlsx",
       "path": "01_Assignment_Brief/Presentation_Schedule_R2.xlsx",
       "kind": "copy",
       "archive_entries": 15,
@@ -11,7 +11,7 @@
       "sha256": "a0526661dccb3cbbdc903c1ff5b13f5cd068560893982db596bdb2143339ba1a"
     },
     {
-      "source": "C:\\Users\\lyuml-win\\iCloudDrive\\Desktop\\y3_s1\\bse3322\\01_lec\\W04_Fire_Modelling.pdf",
+      "source": "C:\\Users\\username\\iCloudDrive\\Desktop\\y3_s1\\bse3322\\01_lec\\W04_Fire_Modelling.pdf",
       "path": "02_References/01_Course_Materials/W04_Fire_Modelling.pdf",
       "kind": "copy",
       "pages": 61,
@@ -20,7 +20,7 @@
       "sha256": "d2413c10f31f0cc2aebf33466c78ea536ea87e0771d4aad87eabf8a6e109ef3a"
     },
     {
-      "source": "C:\\Users\\lyuml-win\\iCloudDrive\\Desktop\\y3_s1\\bse3322\\01_lec\\W03_Fire_Detectors_and_Smoke_Extraction.pdf",
+      "source": "C:\\Users\\username\\iCloudDrive\\Desktop\\y3_s1\\bse3322\\01_lec\\W03_Fire_Detectors_and_Smoke_Extraction.pdf",
       "path": "02_References/01_Course_Materials/W03_Fire_Detectors_and_Smoke_Extraction.pdf",
       "kind": "copy",
       "pages": 66,
@@ -29,7 +29,7 @@
       "sha256": "6f52789c2589787a6ce34cbcb5e53c6b645ce2b6806476d6ae35b4dbea1420dc"
     },
     {
-      "source": "C:\\Users\\lyuml-win\\iCloudDrive\\Desktop\\y3_s1\\bse3322\\03_adaptive_learning\\AL03_Smoke_Extraction.pptx",
+      "source": "C:\\Users\\username\\iCloudDrive\\Desktop\\y3_s1\\bse3322\\03_adaptive_learning\\AL03_Smoke_Extraction.pptx",
       "path": "02_References/01_Course_Materials/AL03_Smoke_Extraction.pptx",
       "kind": "copy",
       "status": "failed",
@@ -135,25 +135,25 @@
       "sha256": "5b74ff513ba3363423ffef1ef7702e1c5dcc8675e45e8448772220703152e9fc"
     },
     {
-      "source": "C:\\Users\\lyuml-win\\iCloudDrive\\Desktop\\y3_s1\\bse3322\\03_adaptive_learning\\AL02_Steckler_Room_Fire.pptx",
+      "source": "C:\\Users\\username\\iCloudDrive\\Desktop\\y3_s1\\bse3322\\03_adaptive_learning\\AL02_Steckler_Room_Fire.pptx",
       "path": "02_References/01_Course_Materials/AL02_Steckler_Room_Fire.pptx",
       "kind": "copy",
       "status": "failed",
-      "error": "Command '['C:\\\\Users\\\\lyuml-win\\\\.cache\\\\codex-runtimes\\\\codex-primary-runtime\\\\dependencies\\\\python\\\\python.exe', '-c', 'import shutil,sys; shutil.copyfile(sys.argv[1],sys.argv[2])', 'C:\\\\Users\\\\lyuml-win\\\\iCloudDrive\\\\Desktop\\\\y3_s1\\\\bse3322\\\\03_adaptive_learning\\\\AL02_Steckler_Room_Fire.pptx', 'C:\\\\Users\\\\lyuml-win\\\\Desktop\\\\polyu_bse3322\\\\02_References\\\\01_Course_Materials\\\\AL02_Steckler_Room_Fire.pptx.part']' timed out after 90 seconds"
+      "error": "Command '['C:\\\\Users\\\\username\\\\.cache\\\\codex-runtimes\\\\codex-primary-runtime\\\\dependencies\\\\python\\\\python.exe', '-c', 'import shutil,sys; shutil.copyfile(sys.argv[1],sys.argv[2])', 'C:\\\\Users\\\\username\\\\iCloudDrive\\\\Desktop\\\\y3_s1\\\\bse3322\\\\03_adaptive_learning\\\\AL02_Steckler_Room_Fire.pptx', 'C:\\\\Users\\\\username\\\\Desktop\\\\polyu_bse3322\\\\02_References\\\\01_Course_Materials\\\\AL02_Steckler_Room_Fire.pptx.part']' timed out after 90 seconds"
     },
     {
-      "source": "C:\\Users\\lyuml-win\\iCloudDrive\\Desktop\\y3_s1\\bse3322\\03_adaptive_learning\\AL01_Fire_Modelling.pptx",
+      "source": "C:\\Users\\username\\iCloudDrive\\Desktop\\y3_s1\\bse3322\\03_adaptive_learning\\AL01_Fire_Modelling.pptx",
       "path": "02_References/01_Course_Materials/AL01_Fire_Modelling.pptx",
       "kind": "copy",
       "status": "failed",
-      "error": "Command '['C:\\\\Users\\\\lyuml-win\\\\.cache\\\\codex-runtimes\\\\codex-primary-runtime\\\\dependencies\\\\python\\\\python.exe', '-c', 'import shutil,sys; shutil.copyfile(sys.argv[1],sys.argv[2])', 'C:\\\\Users\\\\lyuml-win\\\\iCloudDrive\\\\Desktop\\\\y3_s1\\\\bse3322\\\\03_adaptive_learning\\\\AL01_Fire_Modelling.pptx', 'C:\\\\Users\\\\lyuml-win\\\\Desktop\\\\polyu_bse3322\\\\02_References\\\\01_Course_Materials\\\\AL01_Fire_Modelling.pptx.part']' timed out after 90 seconds"
+      "error": "Command '['C:\\\\Users\\\\username\\\\.cache\\\\codex-runtimes\\\\codex-primary-runtime\\\\dependencies\\\\python\\\\python.exe', '-c', 'import shutil,sys; shutil.copyfile(sys.argv[1],sys.argv[2])', 'C:\\\\Users\\\\username\\\\iCloudDrive\\\\Desktop\\\\y3_s1\\\\bse3322\\\\03_adaptive_learning\\\\AL01_Fire_Modelling.pptx', 'C:\\\\Users\\\\username\\\\Desktop\\\\polyu_bse3322\\\\02_References\\\\01_Course_Materials\\\\AL01_Fire_Modelling.pptx.part']' timed out after 90 seconds"
     },
     {
-      "source": "C:\\Users\\lyuml-win\\iCloudDrive\\Desktop\\y3_s1\\bse3322\\00_info\\Teaching_Schedule.pdf",
+      "source": "C:\\Users\\username\\iCloudDrive\\Desktop\\y3_s1\\bse3322\\00_info\\Teaching_Schedule.pdf",
       "path": "01_Assignment_Brief/Teaching_Schedule.pdf",
       "kind": "copy",
       "status": "failed",
-      "error": "Command '['C:\\\\Users\\\\lyuml-win\\\\.cache\\\\codex-runtimes\\\\codex-primary-runtime\\\\dependencies\\\\python\\\\python.exe', '-c', 'import shutil,sys; shutil.copyfile(sys.argv[1],sys.argv[2])', 'C:\\\\Users\\\\lyuml-win\\\\iCloudDrive\\\\Desktop\\\\y3_s1\\\\bse3322\\\\00_info\\\\Teaching_Schedule.pdf', 'C:\\\\Users\\\\lyuml-win\\\\Desktop\\\\polyu_bse3322\\\\01_Assignment_Brief\\\\Teaching_Schedule.pdf.part']' timed out after 90 seconds"
+      "error": "Command '['C:\\\\Users\\\\username\\\\.cache\\\\codex-runtimes\\\\codex-primary-runtime\\\\dependencies\\\\python\\\\python.exe', '-c', 'import shutil,sys; shutil.copyfile(sys.argv[1],sys.argv[2])', 'C:\\\\Users\\\\username\\\\iCloudDrive\\\\Desktop\\\\y3_s1\\\\bse3322\\\\00_info\\\\Teaching_Schedule.pdf', 'C:\\\\Users\\\\username\\\\Desktop\\\\polyu_bse3322\\\\01_Assignment_Brief\\\\Teaching_Schedule.pdf.part']' timed out after 90 seconds"
     }
   ]
 }
