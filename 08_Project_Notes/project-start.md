@@ -1,6 +1,6 @@
 # Group 18 项目起步与课程资料
 
-更新：2026-11-13。课程根目录：`C:\Users\lyuml-win\iCloudDrive\Desktop\y3_s1\bse3322`。
+更新：2026-11-13。课程根目录：`C:\Users\username\iCloudDrive\Desktop\y3_s1\bse3322`。
 
 ## 已确认的项目范围
 

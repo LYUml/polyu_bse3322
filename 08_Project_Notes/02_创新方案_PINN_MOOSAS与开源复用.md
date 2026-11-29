@@ -53,7 +53,7 @@ PINN 和 MOOSAS 不是同一种工具，也不必绑在一起。建议选一个�
 
 [KLEGB/MOOSAS](https://github.com/KLEGB/MOOSAS) 的 MoosasPy 提供几何转换、模型交换、能耗、辐射/采光、气流和耦合工作流。它是建筑性能分析工具包，不是本项目已验证的火灾反应流求解器。
 
-本机 `C:\Users\lyuml-win\Desktop\building-services-agent` 已保留 MOOSAS 复用记录和接口代码。`docs/MOOSAS_MODULE_MAP.md` 记录了几何/模型交换的有界测试，以及气流/原生引擎的历史运行限制；这些不是本作业火灾模拟通过的证据。本轮只读取资料和源码，未调用任何已有 probe、仿真或优化程序。
+本机 `C:\Users\username\Desktop\building-services-agent` 已保留 MOOSAS 复用记录和接口代码。`docs/MOOSAS_MODULE_MAP.md` 记录了几何/模型交换的有界测试，以及气流/原生引擎的历史运行限制；这些不是本作业火灾模拟通过的证据。本轮只读取资料和源码，未调用任何已有 probe、仿真或优化程序。
 
 ### B2 适合的附加任务
 

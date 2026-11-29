@@ -11,7 +11,7 @@ import urllib.request
 import zipfile
 
 ROOT = Path(__file__).resolve().parents[1]
-COURSE = Path(r'C:\Users\lyuml-win\iCloudDrive\Desktop\y3_s1\bse3322')
+COURSE = Path(r'C:\Users\username\iCloudDrive\Desktop\y3_s1\bse3322')
 REF = ROOT / '02_References'
 MANIFEST = REF / '01_下载清单.json'
 

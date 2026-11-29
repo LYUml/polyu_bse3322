@@ -33,12 +33,12 @@ desktop.ini
 *.sz
 
 # Teammate handoff: retain the original case layout and publish source files only.
-/98_wjc/**/*
-!/98_wjc/**/
-!/98_wjc/**/*.fds
-!/98_wjc/**/*.psm.zip
-!/98_wjc/**/*.xlsx
-!/98_wjc/**/*.docx
+/98_Group_Inputs/**/*
+!/98_Group_Inputs/**/
+!/98_Group_Inputs/**/*.fds
+!/98_Group_Inputs/**/*.psm.zip
+!/98_Group_Inputs/**/*.xlsx
+!/98_Group_Inputs/**/*.docx
 
 # Large course slide decks remain local; see reference download manifests
 02_References/01_Course_Materials/AL01_Fire_Modelling.pptx

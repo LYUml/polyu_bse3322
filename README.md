@@ -32,5 +32,5 @@
 | [07_Report](07_Report/) | 中英文报告、源文件、[图表](07_Report/figures/)、[截图](07_Report/previews/)和[视频](07_Report/videos/) |
 | [08_Project_Notes](08_Project_Notes/) | 要求、假设、设计决策和运行交接记录 |
 | [09_PINN_Layer](09_PINN_Layer/) | 代理模型、留出评估和搜索顺序回放 |
-| [98_wjc](98_wjc/) | 组员交来的模型、工作簿及 Word 文档，按原工况保存。本地另含原始运行输出 |
+| [98_Group_Inputs](98_Group_Inputs/) | 组员交来的模型、工作簿及 Word 文档，按原工况保存。本地另含原始运行输出 |
 | [99_Archive](99_Archive/) | 历史材料归档位置 |
