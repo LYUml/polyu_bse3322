@@ -17,8 +17,8 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import numpy as np
 
-BASE = r"C:\Users\Lenovo\Documents\deepseek-harness\default-workspace\BSE3322_Group18\Report"
-DATA = r"C:\Users\Lenovo\Documents\deepseek-harness\default-workspace\_tmp\bse_data"
+BASE = os.path.expanduser('~/Documents/deepseek-harness/default-workspace/BSE3322_Group18/Report')
+DATA = os.path.expanduser('~/Documents/deepseek-harness/default-workspace/_tmp/bse_data')
 FIG = os.path.join(BASE, "figures")
 os.makedirs(FIG, exist_ok=True)
 
